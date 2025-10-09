@@ -268,7 +268,7 @@ export const universities = [
       "Computer Science",
       "Engineering",
       "Mathematics",
-        "Psychology",
+      "Psycology",
       "Accounting",
       "Business administration",
     ],
@@ -297,7 +297,7 @@ export const universities = [
     satRange: "1490–1570",
   },
   {
-    rank: 18,
+    rank: 19,
     name: "Yale University",
     country: "United States",
     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yale_University_logo.svg/2560px-Yale_University_logo.svg.png",
@@ -316,7 +316,7 @@ export const universities = [
     satRange: "1480–1580",
   },
   {
-    rank: 18,
+    rank: 20,
     name: "Princeton University",
     country: "United States",
     logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Princeton_seal.svg/942px-Princeton_seal.svg.png",
