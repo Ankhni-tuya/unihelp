@@ -153,7 +153,7 @@ export default function UniversityFinder() {
         <div className="max-w-7xl mx-auto px-6 py-8">
           <div className="text-center">
             <p className="text-gray-600 text-sm mb-3">
-              © {new Date().getFullYear()} UniHelp. Helping students worldwide.
+              © {new Date().getFullYear()} UniHelp. Helping students worldwide..
             </p>
             <div className="flex justify-center space-x-6 text-sm">
               <a
