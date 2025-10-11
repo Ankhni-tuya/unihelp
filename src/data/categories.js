@@ -30,7 +30,6 @@ export const majorsByCategory = {
     "History",
     "Linguistics",
     "Ancient Studies",
-    "Religious Studies",
   ],
   social: ["Anthropology", "Psychology", "Sociology"],
   health: [
