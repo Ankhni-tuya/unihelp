@@ -43,16 +43,13 @@ export const majorsByCategory = {
     "Surgery",
   ],
   arts: [
-    "Fine Arts",
     "Graphic Design",
-    "Animation",
-    "Photography",
+
     "Fashion Design",
     "Architecture",
-    "Digital Media",
+
     "Film Making",
     "Journalism",
-    "Multimedia Arts",
   ],
   education: [
     "Education Studies",
